@@ -1,0 +1,237 @@
+body{
+    background-color: #FFF8E1;
+    
+}
+#upper{
+    
+}
+#title{
+    text-align: center;
+    color: #4A2E1A;
+     font-family: 'Lora', serif;
+}
+p { font-family: 'Source Serif Pro', serif; }
+
+.buttons {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    font-family: 'Source Serif Pro', serif;
+    font-size: 1.7vw;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.buttons a {
+    flex: 1;              
+    text-align: center;   
+    color: #4A2E1A;
+    text-decoration: none;
+    
+}
+a:hover{
+    transform: scale(1.07);
+    color: #83512e;
+}
+.hr{
+    margin-left: 4%;
+    margin-right: 4%;
+    color: #4A2E1A;
+}
+#h3{
+    color: #4A2E1A;
+    text-align: center;
+    font-weight: 400;
+    font-size: 4vw;
+     font-family: 'Lora', serif;
+     margin-top: 50px;
+     letter-spacing: 2px;
+     word-spacing: 10px;
+     
+}
+#p1{
+    text-align: center;
+    margin-top: 25px;
+    font-size: 2.4vw;
+    word-spacing: 5px;
+    font-weight: 400;
+    color: #4A2E1A;
+
+}
+#box{
+    border: 3px solid;
+    border-color:rgb(187, 183, 183) ;
+    margin-top: 30px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 20px;
+    padding-bottom: 10px;
+}
+#prevenci{
+   text-align: center;
+   font-size: 4vw;
+   font-weight:550;
+   color:#5C4033 ;
+   letter-spacing: 1.7px;
+   margin-top: 11vw;
+   
+   
+   
+}
+#prev_text{
+    font-size: 3.2vw;
+    text-align: center;
+}
+#nikola{
+    text-align: center;
+    font-weight: 900;
+    word-spacing: 5px;
+    font-size: 2vw;
+}
+#ot{
+    text-align: center;
+    font-size: 2vw;
+    font-weight: 600;
+    padding-bottom: 8px;
+}
+#box:hover{
+     transform: scale(1.04);
+    
+}
+a{
+    text-decoration: none;
+    color: #83512e;
+}
+#risk{
+    text-align: center;
+    margin-top: 10vw;
+    color:#5C4033 ;
+    font-size: 4vw;
+}
+#instruktaj{
+     text-align: center;
+    margin-top: 10vw;
+    color:#5C4033 ;
+    font-size: 4vw;
+}
+#team{
+     text-align: center;
+    margin-top: 10vw;
+    color:#5C4033 ;
+    font-size: 4vw;
+}
+#end{
+    margin-top: 100px;
+    width: 80%;
+}
+#end2{
+    font-size: 1.8vw;
+    margin-top: 5vw;
+    text-align: center;
+}
+#text{
+     font-size: 1.7vw;
+     word-spacing:3px ;
+     
+}
+#box2{
+    border: 2px solid;
+     width: 50vw;
+    text-align: center;
+    padding: 20px;    
+    padding-bottom: 25px;
+    padding-top: 25px;
+    border-radius: 10px ;
+    margin-top: 5vw ;
+    margin-left: 23.5%;
+    background-color: #f3eedd;
+    border-color: #4A2E1A;
+}
+#box2:hover{
+     transform: scale(1.008);
+}
+#image_tree{
+    margin-top: 25px;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 10px; 
+    margin-right: 10px;   
+}
+#merki{
+    text-align: center;
+    color: #4A2E1A;
+    font-family: 'Lora', serif;
+    padding-top: 30px;
+    font-size: 2.6vw;
+    padding-bottom: 25px;
+}
+.raz{
+    width: 40%;
+    size: 2px;
+    color: black;
+}
+#ln{
+   text-align: center;
+   color: #4A2E1A;
+    font-family: 'Lora', serif;
+    padding-top: 40px;
+    font-size: 1.5vw;
+    
+}
+#last{
+    padding-bottom: 30px;
+}
+.personal{
+    padding-top: 10px;
+    font-size: 20px;
+     text-align: center;
+}
+#merki2{
+    text-align: center;
+    color: #4A2E1A;
+    font-family: 'Lora', serif;
+    padding-top: 30px;
+    font-size: 2vw;
+    padding-bottom: 0px;
+    padding-bottom: 25px;
+}
+#first{
+    padding-top: 10px;
+}
+#last2{
+    margin-top: 50px;
+
+}
+#merki3{
+       text-align: center;
+    color: #4A2E1A;
+    font-family: 'Lora', serif;
+    padding-top: 30px;
+    font-size: 2vw;
+    padding-bottom: 0px;
+    padding-bottom: 25px;
+}
+#last3{
+    margin-top: 30px;
+}
+#merki4{
+       text-align: center;
+    color: #4A2E1A;
+    font-family: 'Lora', serif;
+    padding-top: 30px;
+    font-size: 2vw;
+    padding-bottom: 0px;
+    padding-bottom: 25px;
+}
+#last4{
+    margin-top: 30px;
+}
+#box5{
+    background-color: #f7f1e3;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 40px;
+    border-radius: 100px;
+    border: 2px solid;
+
+}
